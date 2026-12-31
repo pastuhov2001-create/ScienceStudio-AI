@@ -1,0 +1,4 @@
+#!/bin/sh
+# Изолированный Python; рабочий каталог пользователя сохраняется.
+APP_DIR=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+exec /opt/homebrew/bin/python3.14 -I -B "$APP_DIR/launcher.py" "$@"
